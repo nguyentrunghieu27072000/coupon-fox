@@ -4,7 +4,8 @@ import StoreTile from '@/components/store/StoreTile';
 import SearchBar from '@/components/search/SearchBar';
 import { countCouponsForStore, getFeaturedStores, searchStores } from '@/lib/data';
 
-export const metadata: Metadata = { title: 'Search' };
+// Trang kết quả tìm kiếm luôn noindex: mỗi ?q= tạo một URL mới, không nên để Google lập chỉ mục
+export const metadata: Metadata = { title: 'Search', robots: { index: false, follow: true } };
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const q = (await searchParams).q ?? '';
