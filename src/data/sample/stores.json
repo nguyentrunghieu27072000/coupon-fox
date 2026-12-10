@@ -1,0 +1,408 @@
+[
+  {
+    "id": "lumen-skin",
+    "slug": "lumen-skin",
+    "name": "Lumen Skin",
+    "domain": "lumenskin.example",
+    "logoColor": "#c2410c",
+    "categoryIds": [
+      "beauty"
+    ],
+    "featured": true,
+    "commission": {
+      "type": "percent",
+      "value": 12
+    },
+    "description": "Clean skincare with dermatologist-tested formulas."
+  },
+  {
+    "id": "glow-theory",
+    "slug": "glow-theory",
+    "name": "Glow Theory",
+    "domain": "glowtheory.example",
+    "logoColor": "#9d174d",
+    "categoryIds": [
+      "beauty"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 10
+    },
+    "description": "Makeup and haircare from indie brands."
+  },
+  {
+    "id": "dewdrop-lab",
+    "slug": "dewdrop-lab",
+    "name": "Dewdrop Lab",
+    "domain": "dewdroplab.example",
+    "logoColor": "#db2777",
+    "categoryIds": [
+      "beauty"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 15
+    },
+    "description": "K-beauty body care sets and sheet masks."
+  },
+  {
+    "id": "pixel-forge",
+    "slug": "pixel-forge",
+    "name": "Pixel Forge",
+    "domain": "pixelforge.example",
+    "logoColor": "#5b21b6",
+    "categoryIds": [
+      "electronics"
+    ],
+    "featured": true,
+    "commission": {
+      "type": "percent",
+      "value": 4
+    },
+    "description": "Laptops, monitors and accessories for gamers and creators."
+  },
+  {
+    "id": "circuit-hub",
+    "slug": "circuit-hub",
+    "name": "Circuit Hub",
+    "domain": "circuithub.example",
+    "logoColor": "#0f766e",
+    "categoryIds": [
+      "electronics",
+      "home"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 6
+    },
+    "description": "Smart home devices, doorbells and security cameras."
+  },
+  {
+    "id": "wavelength-audio",
+    "slug": "wavelength-audio",
+    "name": "Wavelength Audio",
+    "domain": "wavelength.example",
+    "logoColor": "#1d4ed8",
+    "categoryIds": [
+      "electronics"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 5
+    },
+    "description": "Earbuds, headphones and portable speakers."
+  },
+  {
+    "id": "console-corner",
+    "slug": "console-corner",
+    "name": "Console Corner",
+    "domain": "consolecorner.example",
+    "logoColor": "#111827",
+    "categoryIds": [
+      "electronics",
+      "toys"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 3
+    },
+    "description": "Consoles, controllers and gaming bundles."
+  },
+  {
+    "id": "northwind-apparel",
+    "slug": "northwind-apparel",
+    "name": "Northwind Apparel",
+    "domain": "northwind-apparel.example",
+    "logoColor": "#1f3a5f",
+    "categoryIds": [
+      "fashion"
+    ],
+    "featured": true,
+    "commission": {
+      "type": "percent",
+      "value": 8
+    },
+    "description": "Everyday basics and outerwear built to last."
+  },
+  {
+    "id": "velvet-lane",
+    "slug": "velvet-lane",
+    "name": "Velvet Lane",
+    "domain": "velvetlane.example",
+    "logoColor": "#831843",
+    "categoryIds": [
+      "fashion",
+      "beauty"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 10
+    },
+    "description": "Occasion dresses, jewelry and accessories."
+  },
+  {
+    "id": "stride-shoes",
+    "slug": "stride-shoes",
+    "name": "Stride Shoes",
+    "domain": "strideshoes.example",
+    "logoColor": "#374151",
+    "categoryIds": [
+      "fashion",
+      "sports"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 7
+    },
+    "description": "Running and lifestyle sneakers for every stride."
+  },
+  {
+    "id": "hearth-living",
+    "slug": "hearth-living",
+    "name": "Hearth Living",
+    "domain": "hearthliving.example",
+    "logoColor": "#92400e",
+    "categoryIds": [
+      "home"
+    ],
+    "featured": true,
+    "commission": {
+      "type": "percent",
+      "value": 8
+    },
+    "description": "Furniture and decor with a warm, modern feel."
+  },
+  {
+    "id": "bloom-root",
+    "slug": "bloom-root",
+    "name": "Bloom & Root",
+    "domain": "bloomandroot.example",
+    "logoColor": "#2f6b3a",
+    "categoryIds": [
+      "home"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 10
+    },
+    "description": "Indoor plants, planters and garden tools."
+  },
+  {
+    "id": "tidy-nest",
+    "slug": "tidy-nest",
+    "name": "Tidy Nest",
+    "domain": "tidynest.example",
+    "logoColor": "#0e7490",
+    "categoryIds": [
+      "home"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 9
+    },
+    "description": "Storage, organization and kitchen gadgets."
+  },
+  {
+    "id": "brickyard-toys",
+    "slug": "brickyard-toys",
+    "name": "Brickyard Toys",
+    "domain": "brickyard.example",
+    "logoColor": "#dc2626",
+    "categoryIds": [
+      "toys"
+    ],
+    "featured": true,
+    "commission": {
+      "type": "percent",
+      "value": 5
+    },
+    "description": "Building sets, plush and collectibles for all ages."
+  },
+  {
+    "id": "spin-arena",
+    "slug": "spin-arena",
+    "name": "Spin Arena",
+    "domain": "spinarena.example",
+    "logoColor": "#7c3aed",
+    "categoryIds": [
+      "toys"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 6
+    },
+    "description": "Battle tops, trading cards and collectible figures."
+  },
+  {
+    "id": "crumb-kitchen",
+    "slug": "crumb-kitchen",
+    "name": "Crumb Kitchen",
+    "domain": "crumbkitchen.example",
+    "logoColor": "#b45309",
+    "categoryIds": [
+      "grocery"
+    ],
+    "featured": true,
+    "commission": {
+      "type": "flat",
+      "value": 25
+    },
+    "description": "Meal kits and pantry staples from local farms."
+  },
+  {
+    "id": "peak-fuel",
+    "slug": "peak-fuel",
+    "name": "Peak Fuel",
+    "domain": "peakfuel.example",
+    "logoColor": "#15803d",
+    "categoryIds": [
+      "grocery",
+      "sports"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 12
+    },
+    "description": "Protein snacks and sports nutrition."
+  },
+  {
+    "id": "cloudpeak-hosting",
+    "slug": "cloudpeak-hosting",
+    "name": "Cloudpeak Hosting",
+    "domain": "cloudpeak.example",
+    "logoColor": "#2563eb",
+    "categoryIds": [
+      "software"
+    ],
+    "featured": true,
+    "commission": {
+      "type": "flat",
+      "value": 100
+    },
+    "description": "Managed WordPress and cloud hosting with free migration."
+  },
+  {
+    "id": "draftly-ai",
+    "slug": "draftly-ai",
+    "name": "Draftly AI",
+    "domain": "draftly.example",
+    "logoColor": "#4f46e5",
+    "categoryIds": [
+      "software"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "recurring",
+      "value": 30
+    },
+    "description": "AI writing and design assistant for teams."
+  },
+  {
+    "id": "shieldline-vpn",
+    "slug": "shieldline-vpn",
+    "name": "ShieldLine VPN",
+    "domain": "shieldline.example",
+    "logoColor": "#065f46",
+    "categoryIds": [
+      "software"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "recurring",
+      "value": 35
+    },
+    "description": "Fast, no-logs VPN for every device."
+  },
+  {
+    "id": "trailhead-gear",
+    "slug": "trailhead-gear",
+    "name": "Trailhead Gear",
+    "domain": "trailheadgear.example",
+    "logoColor": "#3f6212",
+    "categoryIds": [
+      "sports"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 8
+    },
+    "description": "Tents, packs and apparel for every season outdoors."
+  },
+  {
+    "id": "skyhop-travel",
+    "slug": "skyhop-travel",
+    "name": "Skyhop Travel",
+    "domain": "skyhop.example",
+    "logoColor": "#0369a1",
+    "categoryIds": [
+      "travel"
+    ],
+    "featured": true,
+    "commission": {
+      "type": "percent",
+      "value": 4
+    },
+    "description": "Flights, hotels and bundle deals across 120 countries."
+  },
+  {
+    "id": "harbor-stays",
+    "slug": "harbor-stays",
+    "name": "Harbor Stays",
+    "domain": "harborstays.example",
+    "logoColor": "#1e40af",
+    "categoryIds": [
+      "travel"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 6
+    },
+    "description": "Boutique hotels and vacation rentals by the sea."
+  },
+  {
+    "id": "pawsome-supply",
+    "slug": "pawsome-supply",
+    "name": "Pawsome Supply",
+    "domain": "pawsome.example",
+    "logoColor": "#be185d",
+    "categoryIds": [
+      "pets"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 8
+    },
+    "description": "Food, toys and vet-approved care for dogs and cats."
+  },
+  {
+    "id": "tailwag-treats",
+    "slug": "tailwag-treats",
+    "name": "Tailwag Treats",
+    "domain": "tailwag.example",
+    "logoColor": "#a16207",
+    "categoryIds": [
+      "pets",
+      "grocery"
+    ],
+    "featured": false,
+    "commission": {
+      "type": "percent",
+      "value": 10
+    },
+    "description": "Small-batch treats for picky pets."
+  }
+]

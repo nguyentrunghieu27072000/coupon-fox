@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #14161f;
+  --color-paper: #f6f3ee;
+  --color-line: #e7e2d9;
+  --color-muted: #6b6a75;
+  --color-accent: #ff5a36;
+  --color-accent-dark: #e4441f;
+  --color-verified: #138a5b;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-inter), ui-sans-serif, sans-serif;
+  --animate-fade: fade 0.15s ease-out;
+  --animate-pop: pop 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+
+@keyframes fade { from { opacity: 0; } }
+@keyframes pop { from { opacity: 0; transform: scale(0.94) translateY(8px); } }
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+/* Nội dung các trang thông tin (About, Privacy, Terms...) */
+.prose-info a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 2px; }
+.prose-info ul { list-style: disc; padding-left: 1.25rem; }
+.prose-info li + li { margin-top: 0.375rem; }

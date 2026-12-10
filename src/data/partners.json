@@ -1,0 +1,150 @@
+{
+  "_note": "Đối tác affiliate THẬT — nhập tay. scripts/seed.mjs không ghi đè file này. Deal lấy từ trang giá công khai (sourceUrl) ngày checkedAt — kiểm tra lại định kỳ vì giá có thể đổi.",
+  "stores": [
+    {
+      "id": "elegant-themes",
+      "slug": "elegant-themes",
+      "name": "Elegant Themes",
+      "domain": "elegantthemes.com",
+      "affiliateUrl": "https://www.elegantthemes.com/affiliates/idevaffiliate.php?id=24666",
+      "logoUrl": "/logos/elegant-themes.png",
+      "logoColor": "#ff3e9a",
+      "categoryIds": [
+        "software"
+      ],
+      "featured": true,
+      "commission": {
+        "type": "percent",
+        "value": 50
+      },
+      "description": "Makers of Divi, the popular WordPress theme and visual page builder, plus the Bloom and Monarch plugins."
+    },
+    {
+      "id": "total-traffic-and-conversion",
+      "slug": "total-traffic-and-conversion",
+      "name": "Total Traffic and Conversion",
+      "domain": "totaltrafficandconversion.com",
+      "affiliateUrl": "https://ciucode.krtra.com/t/pQ7z2S69wgCp",
+      "logoColor": "#1e5aa8",
+      "categoryIds": [
+        "business"
+      ],
+      "featured": true,
+      "commission": {
+        "type": "percent",
+        "value": 30
+      },
+      "description": "Greg Dixon's integrated marketing agency. Helps course creators and membership owners launch and market their programs. Checkout and affiliate tracking run on Kartra."
+    }
+  ],
+  "coupons": [
+    {
+      "id": "p-elegant-themes-001",
+      "storeId": "elegant-themes",
+      "type": "deal",
+      "discount": "SAVE 69%",
+      "title": "Save 69% with Divi Pro — $277/year",
+      "description": "Divi plus Divi AI, Divi Cloud, Divi VIP, Divi Teams and Divi Dash — $611 off vs. buying each service separately. Includes a $50 Divi Marketplace credit. 30-day money-back guarantee.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://www.elegantthemes.com/join/",
+      "checkedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "p-elegant-themes-002",
+      "storeId": "elegant-themes",
+      "type": "deal",
+      "discount": "SAVE 72%",
+      "title": "Divi Lifetime + Pro — save 72%",
+      "description": "Pay $297 once for lifetime Divi and Divi Dash, then $212/year for Pro services (cancel anytime and keep Divi). $751 off vs. buying separately. 30-day money-back guarantee.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://www.elegantthemes.com/join/",
+      "checkedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "p-elegant-themes-003",
+      "storeId": "elegant-themes",
+      "type": "deal",
+      "discount": "$249 ONCE",
+      "title": "Divi Lifetime — one payment, unlimited sites",
+      "description": "Lifetime access to Divi with unlimited website use and lifetime updates for a single $249 payment. No recurring subscription. 30-day money-back guarantee.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://www.elegantthemes.com/join/",
+      "checkedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "p-elegant-themes-004",
+      "storeId": "elegant-themes",
+      "type": "deal",
+      "discount": "$89/YR",
+      "title": "Divi Yearly — all themes & plugins for $89/year",
+      "description": "Annual access to Divi, Extra, Bloom and Monarch with updates and support. 30-day money-back guarantee.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://www.elegantthemes.com/join/",
+      "checkedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "p-elegant-themes-005",
+      "storeId": "elegant-themes",
+      "type": "deal",
+      "discount": "$50 CREDIT",
+      "title": "$50 Divi Marketplace credit + 10% off with Divi Pro",
+      "description": "Divi Pro members get a one-time $50 Marketplace credit plus 10% off every Divi Marketplace purchase through Divi VIP.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://www.elegantthemes.com/join/",
+      "checkedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "p-total-traffic-and-conversion-001",
+      "storeId": "total-traffic-and-conversion",
+      "type": "deal",
+      "discount": "FROM $633/MO",
+      "title": "Course Launch and Marketing Retainer",
+      "description": "Done-for-you launch and marketing for your online course or membership: landing pages, affiliate setup, lead magnets, SEO, social and email. Bronze, Silver and Gold levels set implementation speed. Starts at $633/month (reduced rate in return for 33% of course sales).",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://www.gregdixon.net/courselaunchandmarketing",
+      "checkedAt": "2026-12-09T00:00:00.000Z"
+    }
+  ]
+}

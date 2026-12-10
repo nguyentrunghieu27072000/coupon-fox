@@ -1,0 +1,90 @@
+[
+  {
+    "id": "beauty",
+    "slug": "beauty",
+    "name": "Beauty",
+    "icon": "💄",
+    "order": 1,
+    "trend": "#1 TikTok Shop category; cosmetics +9.5% (Adobe)"
+  },
+  {
+    "id": "electronics",
+    "slug": "electronics",
+    "name": "Electronics",
+    "icon": "💻",
+    "order": 2,
+    "trend": "Largest holiday category, $63.3B (Adobe)"
+  },
+  {
+    "id": "fashion",
+    "slug": "fashion",
+    "name": "Fashion",
+    "icon": "👗",
+    "order": 3,
+    "trend": "Apparel $51.3B (Adobe); womenswear #2 on TikTok Shop"
+  },
+  {
+    "id": "home",
+    "slug": "home-garden",
+    "name": "Home & Garden",
+    "icon": "🏡",
+    "order": 4,
+    "trend": "Furniture +7.3% (Adobe)"
+  },
+  {
+    "id": "toys",
+    "slug": "toys-games",
+    "name": "Toys & Games",
+    "icon": "🧸",
+    "order": 5,
+    "trend": "Toys +9.6% (Adobe); collectibles +30% MoM on TikTok Shop"
+  },
+  {
+    "id": "grocery",
+    "slug": "grocery-meal-kits",
+    "name": "Grocery & Meal Kits",
+    "icon": "🥗",
+    "order": 6,
+    "trend": "Fastest-growing holiday category, +10.3% (Adobe)"
+  },
+  {
+    "id": "software",
+    "slug": "software-tools",
+    "name": "Software & Tools",
+    "icon": "🧩",
+    "order": 7,
+    "trend": "Highest commissions: 20–50% recurring"
+  },
+  {
+    "id": "business",
+    "slug": "business-marketing",
+    "name": "Business & Marketing",
+    "icon": "📈",
+    "order": 8,
+    "trend": "High-ticket services; affiliate partners only"
+  },
+  {
+    "id": "sports",
+    "slug": "sports-outdoors",
+    "name": "Sports & Outdoors",
+    "icon": "⛺",
+    "order": 9,
+    "trend": "Top-5 TikTok Shop category"
+  },
+  {
+    "id": "travel",
+    "slug": "travel",
+    "name": "Travel",
+    "icon": "✈️",
+    "order": 10,
+    "trend": null
+  },
+  {
+    "id": "pets",
+    "slug": "pets",
+    "name": "Pets",
+    "icon": "🐾",
+    "order": 11,
+    "trend": null
+  }
+]
