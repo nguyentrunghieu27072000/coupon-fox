@@ -7,7 +7,6 @@ import { eventStatus, getCouponsByEvent, getEventBySlug, getEvents } from '@/lib
 type Params = { params: Promise<{ slug: string }> };
 
 // Trạng thái sự kiện phụ thuộc thời gian → render lại mỗi giờ
-export const revalidate = 3600;
 export const generateStaticParams = () => getEvents().map((e) => ({ slug: e.slug }));
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {

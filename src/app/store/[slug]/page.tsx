@@ -18,7 +18,6 @@ import { OUT_LINK_REL, storeOutUrl } from '@/lib/links';
 
 type Params = { params: Promise<{ slug: string }> };
 
-export const revalidate = 3600;
 
 export const generateStaticParams = () => getStores().map((s) => ({ slug: s.slug }));
 

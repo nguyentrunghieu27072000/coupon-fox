@@ -17,7 +17,6 @@ import {
 } from '@/lib/data';
 
 // Coupon hết hạn & sự kiện theo mùa phụ thuộc thời gian → render lại mỗi giờ
-export const revalidate = 3600;
 
 function SectionTitle({ title, href, cta }: { title: string; href?: string; cta?: string }) {
   return (

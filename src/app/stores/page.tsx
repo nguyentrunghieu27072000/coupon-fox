@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { countCouponsForStore, getStores } from '@/lib/data';
 
 export const metadata: Metadata = { title: 'All Stores A–Z' };
-export const revalidate = 3600;
 
 export default function StoresPage() {
   const groups = new Map<string, ReturnType<typeof getStores>>();

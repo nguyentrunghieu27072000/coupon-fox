@@ -115,11 +115,3 @@ export const getCouponsByEvent = (eventId: string) =>
         commissionScore(b.store.commission) - commissionScore(a.store.commission),
     );
 
-// Tìm kiếm
-export const searchStores = (q: string) => {
-  const term = q.trim().toLowerCase();
-  if (!term) return [];
-  return stores.filter(
-    (s) => s.name.toLowerCase().includes(term) || s.domain.toLowerCase().includes(term),
-  );
-};

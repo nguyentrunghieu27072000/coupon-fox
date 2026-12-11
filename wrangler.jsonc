@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "coupon-fox",
+  "compatibility_date": "2026-12-08",
+  // Chỉ phục vụ file tĩnh do `next build` (output: 'export') tạo ra — không có Worker code
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}

@@ -6,7 +6,6 @@ import { countCouponsForStore, getCategories, getCategoryBySlug, getCouponsByCat
 
 type Params = { params: Promise<{ slug: string }> };
 
-export const revalidate = 3600;
 
 export const generateStaticParams = () => getCategories().map((c) => ({ slug: c.slug }));
 
