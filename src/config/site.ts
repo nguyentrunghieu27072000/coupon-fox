@@ -10,7 +10,7 @@ export const SITE = {
   // Ngày cập nhật gần nhất của các trang pháp lý (About/Privacy/Terms/Disclosure)
   legalUpdated: '2026-12-09',
   // Địa chỉ gốc của trang (dùng cho canonical, sitemap). Đặt biến môi trường khi deploy.
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.coupon-fox.com',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://coupon-fox.com',
   // MẶC ĐỊNH CHẶN Google lập chỉ mục (bản thử nghiệm có dữ liệu mẫu).
   // Chỉ đặt NEXT_PUBLIC_ALLOW_INDEXING=true khi ra mắt thật, sau khi đã gỡ dữ liệu mẫu.
   allowIndexing: process.env.NEXT_PUBLIC_ALLOW_INDEXING === 'true',
