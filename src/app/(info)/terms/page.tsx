@@ -1,12 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import InfoPage, { H2 } from '@/components/layout/InfoPage';
 import { SITE } from '@/config/site';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Terms of Use',
   description: `Terms for using ${SITE.name}.`,
-};
+  path: '/terms',
+});
 
 export default function TermsPage() {
   return (

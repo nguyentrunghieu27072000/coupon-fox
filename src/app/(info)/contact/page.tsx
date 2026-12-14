@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import InfoPage, { H2 } from '@/components/layout/InfoPage';
 import { SITE } from '@/config/site';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Contact',
   description: `Get in touch with ${SITE.name}.`,
-};
+  path: '/contact',
+});
 
 export default function ContactPage() {
   const email = SITE.contactEmail;

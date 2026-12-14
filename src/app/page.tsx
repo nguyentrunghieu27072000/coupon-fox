@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import SearchBar from '@/components/search/SearchBar';
 import StoreTile from '@/components/store/StoreTile';
@@ -16,7 +17,18 @@ import {
   getStoresByCategory,
 } from '@/lib/data';
 
-// Coupon hết hạn & sự kiện theo mùa phụ thuộc thời gian → render lại mỗi giờ
+export const metadata: Metadata = { alternates: { canonical: '/' } };
+
+// Dữ liệu có cấu trúc (JSON-LD): giúp Google hiểu tên site và logo
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', name: SITE.name, url: SITE.url },
+    { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: `${SITE.url}/apple-icon.png` },
+  ],
+};
+
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
 function SectionTitle({ title, href, cta }: { title: string; href?: string; cta?: string }) {
   return (
@@ -43,6 +55,7 @@ export default function Home() {
 
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* Hero */}
       <section className="relative overflow-hidden bg-ink text-white">
         <div aria-hidden className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-accent/30 blur-3xl" />
@@ -87,12 +100,14 @@ export default function Home() {
           </section>
         )}
 
-        <section>
-          <SectionTitle title={`${SITE.name} Exclusive Codes`} />
-          <div className="grid gap-4 lg:grid-cols-2">
-            {exclusive.map((c) => <CouponCard key={c.id} coupon={c} />)}
-          </div>
-        </section>
+        {exclusive.length > 0 && (
+          <section>
+            <SectionTitle title={`${SITE.name} Exclusive Codes`} />
+            <div className="grid gap-4 lg:grid-cols-2">
+              {exclusive.map((c) => <CouponCard key={c.id} coupon={c} />)}
+            </div>
+          </section>
+        )}
 
         <section id="categories" className="scroll-mt-32">
           <SectionTitle title="Shop by Category" />
@@ -106,7 +121,7 @@ export default function Home() {
                 <span className="grid h-12 w-12 place-items-center rounded-xl bg-paper text-2xl">{c.icon}</span>
                 <span>
                   <span className="block font-semibold text-ink group-hover:text-accent">{c.name}</span>
-                  <span className="text-xs text-muted">{getStoresByCategory(c.id).length} stores</span>
+                  <span className="text-xs text-muted">{plural(getStoresByCategory(c.id).length, 'store')}</span>
                 </span>
               </Link>
             ))}

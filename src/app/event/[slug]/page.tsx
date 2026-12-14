@@ -2,16 +2,24 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import CouponList from '@/components/coupon/CouponList';
-import { eventStatus, getCouponsByEvent, getEventBySlug, getEvents } from '@/lib/data';
+import { eventHasOffers, eventStatus, getCouponsByEvent, getEventBySlug, getEvents } from '@/lib/data';
+import { pageMeta } from '@/lib/seo';
+import { SITE } from '@/config/site';
 
 type Params = { params: Promise<{ slug: string }> };
 
-// Trạng thái sự kiện phụ thuộc thời gian → render lại mỗi giờ
 export const generateStaticParams = () => getEvents().map((e) => ({ slug: e.slug }));
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const ev = getEventBySlug((await params).slug);
-  return { title: ev ? `${ev.name} Coupons & Deals` : 'Event not found' };
+  if (!ev) return { title: 'Event not found' };
+  const meta = pageMeta({
+    title: `${ev.name} Coupons & Deals`,
+    description: `${ev.name} deals and offers on ${SITE.name}, collected from official store pages.`,
+    path: `/event/${ev.slug}`,
+  });
+  // Sự kiện chưa có ưu đãi nào → không cho index (trang rỗng)
+  return eventHasOffers(ev) ? meta : { ...meta, robots: { index: false, follow: true } };
 }
 
 const fmt = (iso: string) => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });

@@ -5,6 +5,7 @@ import eventsJson from '@/data/events.json';
 import storesJson from '@/data/sample/stores.json';
 import couponsJson from '@/data/sample/coupons.json';
 import partnersJson from '@/data/partners.json';
+import { SITE } from '@/config/site';
 import type { ICategory, ICommission, ICoupon, ICouponWithStore, IEvent, IStore } from '@/types/coupon';
 
 const categories = [...(categoriesJson as ICategory[])].sort((a, b) => a.order - b.order);
@@ -34,8 +35,9 @@ function assertRealPartnerData() {
 }
 assertRealPartnerData();
 
-const stores = [...partnerStores, ...(storesJson as IStore[])];
-const coupons = [...partnerCoupons, ...(couponsJson as ICoupon[])];
+// Dữ liệu mẫu chỉ được gộp vào khi bật NEXT_PUBLIC_SAMPLE_DATA (máy local)
+const stores = [...partnerStores, ...(SITE.sampleData ? (storesJson as IStore[]) : [])];
+const coupons = [...partnerCoupons, ...(SITE.sampleData ? (couponsJson as ICoupon[]) : [])];
 
 export const isPartner = (store: IStore) => partnerIds.has(store.id);
 export const getPartnerStores = () => [...partnerStores].sort((a, b) => a.name.localeCompare(b.name));
@@ -55,8 +57,10 @@ export const formatCommission = ({ type, value }: ICommission) =>
   type === 'flat' ? `$${value}/sale` : type === 'recurring' ? `${value}% recurring` : `${value}%`;
 
 // Danh mục
-export const getCategories = () => categories;
-export const getCategoryBySlug = (slug: string) => categories.find((c) => c.slug === slug);
+// Chỉ hiện danh mục có ít nhất 1 cửa hàng — tránh trang rỗng (Google coi là nội dung mỏng)
+const visibleCategories = categories.filter((c) => stores.some((s) => s.categoryIds.includes(c.id)));
+export const getCategories = () => visibleCategories;
+export const getCategoryBySlug = (slug: string) => visibleCategories.find((c) => c.slug === slug);
 
 // Cửa hàng
 export const getStores = () => [...stores].sort((a, b) => a.name.localeCompare(b.name));
@@ -103,7 +107,9 @@ export const getEvents = () => events;
 export const getEventBySlug = (slug: string) => events.find((e) => e.slug === slug);
 export const eventStatus = (e: IEvent, now = Date.now()): EventStatus =>
   now < new Date(e.startsAt).getTime() ? 'upcoming' : now > new Date(e.endsAt).getTime() ? 'ended' : 'live';
-export const getActiveEvent = () => events.find((e) => eventStatus(e) === 'live');
+export const eventHasOffers = (e: IEvent) => coupons.some((c) => c.event === e.id);
+// Chỉ quảng bá sự kiện đang diễn ra VÀ có ưu đãi
+export const getActiveEvent = () => events.find((e) => eventStatus(e) === 'live' && eventHasOffers(e));
 // Coupon còn hạn trước, trong đó cửa hàng hoa hồng cao lên đầu
 export const getCouponsByEvent = (eventId: string) =>
   coupons

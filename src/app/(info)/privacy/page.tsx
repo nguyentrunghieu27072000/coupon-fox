@@ -1,12 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import InfoPage, { H2 } from '@/components/layout/InfoPage';
 import { SITE } from '@/config/site';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Privacy Policy',
   description: `What data ${SITE.name} collects and how it is used.`,
-};
+  path: '/privacy',
+});
 
 // LƯU Ý: Cập nhật trang này mỗi khi thêm analytics, form, newsletter hoặc đổi nhà cung cấp hosting.
 export default function PrivacyPage() {

@@ -15,6 +15,7 @@ import {
   isPartner,
 } from '@/lib/data';
 import { OUT_LINK_REL, storeOutUrl } from '@/lib/links';
+import { pageMeta } from '@/lib/seo';
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -28,7 +29,13 @@ const hasActiveCodes = (storeId: string) => getCouponsByStore(storeId).some((c) 
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const store = getStoreBySlug((await params).slug);
-  return { title: store ? storeHeading(store.name, hasActiveCodes(store.id)) : 'Store not found' };
+  if (!store) return { title: 'Store not found' };
+  const n = countCouponsForStore(store.id);
+  return pageMeta({
+    title: storeHeading(store.name, hasActiveCodes(store.id)),
+    description: `${n} current ${store.name} offer${n === 1 ? '' : 's'}, checked against ${store.domain}. ${store.description}`,
+    path: `/store/${store.slug}`,
+  });
 }
 
 export default async function StorePage({ params }: Params) {

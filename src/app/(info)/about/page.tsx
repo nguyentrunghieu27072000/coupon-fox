@@ -1,12 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import InfoPage, { H2 } from '@/components/layout/InfoPage';
 import { SITE } from '@/config/site';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'About Us',
   description: `${SITE.name} lists verified deals for software, web and creator tools — sourced from official pages.`,
-};
+  path: '/about',
+});
 
 export default function AboutPage() {
   return (

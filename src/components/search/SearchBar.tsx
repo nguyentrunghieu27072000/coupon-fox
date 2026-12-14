@@ -20,7 +20,7 @@ export default function SearchBar({ size = 'sm', initial = '' }: { size?: 'sm' |
       <input
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder="Search stores, e.g. Pixel Forge"
+        placeholder="Search stores, e.g. Elegant Themes"
         aria-label="Search stores"
         className={`min-w-0 flex-1 bg-transparent text-ink placeholder:text-muted focus:outline-none ${lg ? 'px-5 text-lg' : 'px-4 text-sm'}`}
       />

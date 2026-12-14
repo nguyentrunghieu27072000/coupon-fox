@@ -14,4 +14,11 @@ export const SITE = {
   // MẶC ĐỊNH CHẶN Google lập chỉ mục (bản thử nghiệm có dữ liệu mẫu).
   // Chỉ đặt NEXT_PUBLIC_ALLOW_INDEXING=true khi ra mắt thật, sau khi đã gỡ dữ liệu mẫu.
   allowIndexing: process.env.NEXT_PUBLIC_ALLOW_INDEXING === 'true',
+  // 25 cửa hàng mẫu (src/data/sample) chỉ để phát triển giao diện. Mặc định TẮT → bản deploy chỉ có đối tác thật.
+  // Bật ở máy local bằng NEXT_PUBLIC_SAMPLE_DATA=true trong .env
+  sampleData: process.env.NEXT_PUBLIC_SAMPLE_DATA === 'true',
 };
+
+if (SITE.allowIndexing && SITE.sampleData) {
+  throw new Error('Không được cho Google index khi đang bật dữ liệu mẫu (NEXT_PUBLIC_SAMPLE_DATA).');
+}

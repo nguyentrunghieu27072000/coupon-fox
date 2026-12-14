@@ -1,8 +1,14 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
+import { SITE } from '@/config/site';
 import Link from 'next/link';
 import { countCouponsForStore, getStores } from '@/lib/data';
 
-export const metadata: Metadata = { title: 'All Stores A–Z' };
+export const metadata: Metadata = pageMeta({
+  title: 'All Stores A–Z',
+  description: `Browse every store on ${SITE.name} from A to Z and jump straight to its current deals and offers.`,
+  path: '/stores',
+});
 
 export default function StoresPage() {
   const groups = new Map<string, ReturnType<typeof getStores>>();

@@ -1,13 +1,15 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import InfoPage, { H2 } from '@/components/layout/InfoPage';
 import { SITE } from '@/config/site';
 import { getPartnerStores } from '@/lib/data';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: 'Affiliate Disclosure',
   description: `How ${SITE.name} earns money through affiliate links.`,
-};
+  path: '/affiliate-disclosure',
+});
 
 export default function AffiliateDisclosurePage() {
   const partners = getPartnerStores();
