@@ -6,6 +6,7 @@ import StoreLogo from '../store/StoreLogo';
 import CouponModal from './CouponModal';
 import type { ICouponWithStore } from '@/types/coupon';
 import { compactNumber, expiryLabel, timeAgo } from '@/lib/format';
+import { OUT_LINK_REL, couponOutUrl } from '@/lib/links';
 
 interface Props {
   coupon: ICouponWithStore;
@@ -72,12 +73,15 @@ export default function CouponCard({ coupon, showStore = true }: Props) {
               </span>
             </button>
           ) : (
-            <button
-              onClick={() => setOpen(true)}
-              className="h-11 w-full shrink-0 rounded-xl bg-ink font-semibold text-white hover:bg-ink/85 transition-colors sm:w-44"
+            // Deal không có mã → mở thẳng trang cửa hàng (tab mới), không cần popup
+            <a
+              href={couponOutUrl(coupon)}
+              target="_blank"
+              rel={OUT_LINK_REL}
+              className="grid h-11 w-full shrink-0 place-items-center rounded-xl bg-ink font-semibold text-white hover:bg-ink/85 transition-colors sm:w-44"
             >
               Get Deal
-            </button>
+            </a>
           )}
         </div>
       </article>
