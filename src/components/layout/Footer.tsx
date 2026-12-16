@@ -1,41 +1,41 @@
 import Link from 'next/link';
 import { SITE } from '@/config/site';
-import { getCategories } from '@/lib/data';
 import BackToTop from './BackToTop';
+import FoxMark from './FoxMark';
 
-const Footer = () => {
-  const cols: { title: string; links: [string, string][] }[] = [
-    { title: 'About', links: [['About', '/about'], ['How We Verify Deals', '/how-we-verify'], ['How We Make Money', '/affiliate-disclosure'], ['Contact', '/contact']] },
-    { title: 'Shop', links: [['All Stores', '/stores'], ...getCategories().slice(0, 4).map((c): [string, string] => [c.name, `/category/${c.slug}`])] },
-    { title: 'Legal', links: [['Affiliate Disclosure', '/affiliate-disclosure'], ['Privacy Policy', '/privacy'], ['Terms of Use', '/terms']] },
-  ];
-  return (
-    <footer className="relative mt-20 overflow-hidden bg-ink text-white">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:grid-cols-4">
-        <div>
-          <div className="font-display text-2xl font-extrabold">{SITE.name}</div>
-          <p className="mt-3 text-sm text-white/60">{SITE.tagline}.</p>
-        </div>
-        {cols.map((col) => (
-          <div key={col.title}>
-            <h3 className="mb-4 text-sm font-bold uppercase tracking-wider text-white/50">{col.title}</h3>
-            <ul className="space-y-2.5 text-sm">
-              {col.links.map(([label, href]) => (
-                <li key={label}><Link href={href} className="text-white/80 hover:text-accent">{label}</Link></li>
-              ))}
-            </ul>
-          </div>
-        ))}
+// Footer tối giản: logo + link một hàng, dòng bản quyền + công bố hoa hồng bên dưới.
+const LINKS: [string, string][] = [
+  ['All stores', '/stores'],
+  ['About', '/about'],
+  ['How we verify', '/how-we-verify'],
+  ['Affiliate disclosure', '/affiliate-disclosure'],
+  ['Privacy', '/privacy'],
+  ['Terms', '/terms'],
+  ['Contact', '/contact'],
+];
+
+const Footer = () => (
+  <footer className="mt-24 border-t border-line bg-white">
+    <div className="mx-auto max-w-7xl px-4 py-10">
+      <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <Link href="/" className="flex items-center gap-2">
+          <FoxMark className="h-7 w-7" />
+          <span className="font-display text-lg font-extrabold tracking-tight text-ink">
+            {SITE.nameParts[0]}<span className="text-accent">{SITE.nameParts[1]}</span>
+          </span>
+        </Link>
+        <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted" aria-label="Footer">
+          {LINKS.map(([label, href]) => (
+            <Link key={href} href={href} className="hover:text-ink">{label}</Link>
+          ))}
+        </nav>
       </div>
-      <div className="mx-auto max-w-7xl border-t border-white/10 px-4 py-6 text-xs text-white/50">
-        © {SITE.year} {SITE.name}. Shopping through some links may earn us a commission. Third-party trademarks belong to their respective owners.
-      </div>
-      <div aria-hidden className="pointer-events-none -mb-6 select-none text-center font-display text-[18vw] font-black leading-none text-white/[0.04]">
-        {SITE.name}
-      </div>
-      <BackToTop />
-    </footer>
-  );
-};
+      <p className="mt-8 text-xs text-muted">
+        © {SITE.year} {SITE.name}. Some links earn us a commission at no extra cost to you.
+      </p>
+    </div>
+    <BackToTop />
+  </footer>
+);
 
 export default Footer;
