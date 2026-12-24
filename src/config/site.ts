@@ -17,6 +17,8 @@ export const SITE = {
   // 25 cửa hàng mẫu (src/data/sample) chỉ để phát triển giao diện. Mặc định TẮT → bản deploy chỉ có đối tác thật.
   // Bật ở máy local bằng NEXT_PUBLIC_SAMPLE_DATA=true trong .env
   sampleData: process.env.NEXT_PUBLIC_SAMPLE_DATA === 'true',
+  // Google Analytics 4 — Measurement ID (công khai, không phải bí mật). Để trống để tắt.
+  gaId: process.env.NEXT_PUBLIC_GA_ID ?? 'G-5PKPJ57EW4',
 };
 
 if (SITE.allowIndexing && SITE.sampleData) {

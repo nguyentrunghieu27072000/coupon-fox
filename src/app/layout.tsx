@@ -4,6 +4,7 @@ import './globals.css';
 import SiteLayout from '@/components/layout/SiteLayout';
 import { SITE } from '@/config/site';
 import { OG_IMAGE } from '@/lib/seo';
+import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const bricolage = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-bricolage' });
@@ -22,6 +23,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`${inter.variable} ${bricolage.variable}`}>
       <body className="font-sans antialiased">
+        <GoogleAnalytics />
         {SITE.sampleData && (
           <div className="bg-ink px-4 py-1.5 text-center text-xs text-white/80">
             Preview build — stores with <code>.example</code> domains are sample data, not real offers.
