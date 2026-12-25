@@ -3,12 +3,12 @@ export const SITE = {
   name: 'CouponFox',
   nameParts: ['Coupon', 'Fox'], // phần thứ 2 tô màu accent trên logo
 
-  tagline: 'Sly savings: verified coupon codes & deals, updated daily',
+  tagline: 'Sly savings on website & business tools — every deal checked against the official source',
   year: new Date().getFullYear(),
   // TODO trước khi ra mắt: điền email liên hệ thật (vd. hello@<tên-miền-của-bạn>). Để trống thì trang Contact báo "coming soon".
   contactEmail: 'contact@coupon-fox.com',
   // Ngày cập nhật gần nhất của các trang pháp lý (About/Privacy/Terms/Disclosure)
-  legalUpdated: '2026-12-09',
+  legalUpdated: '2026-12-25',
   // Địa chỉ gốc của trang (dùng cho canonical, sitemap). Đặt biến môi trường khi deploy.
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://coupon-fox.com',
   // MẶC ĐỊNH CHẶN Google lập chỉ mục (bản thử nghiệm có dữ liệu mẫu).

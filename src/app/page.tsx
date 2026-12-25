@@ -62,11 +62,11 @@ export default function Home() {
         <div aria-hidden className="absolute -bottom-32 left-10 h-80 w-80 rounded-full bg-verified/20 blur-3xl" />
         <div className="relative mx-auto max-w-4xl px-4 py-20 text-center md:py-28">
           <p className="mb-4 inline-block rounded-full bg-white/10 px-4 py-1 text-sm text-white/80">
-            {getStores().length} stores · updated daily
+            {getStores().length} stores · every offer checked at the source
           </p>
           <h1 className="font-display text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">
             Stop paying full price.<br />
-            <span className="text-accent">Find a code in seconds.</span>
+            <span className="text-accent">Find a real deal in seconds.</span>
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-lg text-white/70">{SITE.tagline}.</p>
           <div className="mx-auto mt-8 max-w-xl"><SearchBar size="lg" /></div>
@@ -136,7 +136,7 @@ export default function Home() {
           <aside className="h-fit rounded-3xl bg-accent p-7 text-white lg:sticky lg:top-36">
             <h3 className="font-display text-2xl font-extrabold">How it works</h3>
             <ol className="mt-5 space-y-4 text-sm">
-              {['Search for the store you’re shopping at.', 'Click “Show Code” and copy it.', 'Paste the code at checkout and save.'].map((t, i) => (
+              {['Find the store or tool you’re about to buy.', 'Click “Get Deal” — or “Show Code” and copy it.', 'Confirm the final price at checkout and save.'].map((t, i) => (
                 <li key={t} className="flex gap-3">
                   <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-white font-bold text-accent">{i + 1}</span>
                   <span className="pt-1 text-white/90">{t}</span>
