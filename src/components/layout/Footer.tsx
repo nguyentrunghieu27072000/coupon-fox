@@ -6,6 +6,7 @@ import FoxMark from './FoxMark';
 // Footer tối giản: logo + link một hàng, dòng bản quyền + công bố hoa hồng bên dưới.
 const LINKS: [string, string][] = [
   ['All stores', '/stores'],
+  ['Blog', '/blog'],
   ['About', '/about'],
   ['How we verify', '/how-we-verify'],
   ['Affiliate disclosure', '/affiliate-disclosure'],

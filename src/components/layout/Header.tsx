@@ -9,7 +9,7 @@ const Header = () => {
   const activeEvent = getActiveEvent();
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center gap-6 px-4 py-3">
+      <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:gap-6">
         <Link href="/" className="flex shrink-0 items-center gap-2">
           <FoxMark />
           <span className="font-display text-xl font-extrabold tracking-tight text-ink">
@@ -17,13 +17,14 @@ const Header = () => {
           </span>
         </Link>
         <div className="hidden max-w-lg flex-1 md:block"><SearchBar /></div>
-        <nav className="ml-auto flex items-center gap-5 text-sm font-semibold text-muted">
+        <nav className="ml-auto flex items-center gap-4 text-sm font-semibold text-muted sm:gap-5">
           {activeEvent && (
             <Link href={`/event/${activeEvent.slug}`} className="hidden rounded-full bg-accent/10 px-3 py-1 text-accent hover:bg-accent hover:text-white lg:inline">
               {activeEvent.icon} {activeEvent.name}
             </Link>
           )}
-          <Link href="/stores" className="hover:text-ink">All Stores</Link>
+          <Link href="/stores" className="whitespace-nowrap hover:text-ink">All Stores</Link>
+          <Link href="/blog" className="hover:text-ink">Blog</Link>
           <Link href="/#categories" className="hidden hover:text-ink sm:inline">Categories</Link>
         </nav>
       </div>
