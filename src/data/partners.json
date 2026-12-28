@@ -35,6 +35,24 @@
         "value": 30
       },
       "description": "Greg Dixon's integrated marketing agency. Helps course creators and membership owners launch and market their programs. Checkout and affiliate tracking run on Kartra."
+    },
+    {
+      "id": "elementor",
+      "slug": "elementor",
+      "name": "Elementor",
+      "domain": "elementor.com",
+      "affiliateUrl": "https://be.elementor.com/visit/?bta=233406&brand=elementor",
+      "logoUrl": "/logos/elementor.svg",
+      "logoColor": "#ed01ee",
+      "categoryIds": [
+        "software"
+      ],
+      "featured": true,
+      "commission": {
+        "type": "percent",
+        "value": 50
+      },
+      "description": "The most popular drag-and-drop page builder for WordPress. The core plugin is free; Elementor Pro adds the Theme Builder, more widgets, forms, popups and WooCommerce building."
     }
   ],
   "coupons": [
@@ -145,6 +163,96 @@
       "expiresAt": null,
       "sourceUrl": "https://www.gregdixon.net/courselaunchandmarketing",
       "checkedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "p-elementor-001",
+      "storeId": "elementor",
+      "type": "deal",
+      "discount": "$60/YR",
+      "title": "Elementor Pro Essential — $60/year ($5/mo) for 1 site",
+      "description": "Pro editor with 57 widgets, the Theme Builder, dynamic content and the form builder for one website. Popups, custom CSS and WooCommerce building are not included. Billed annually; 30-day money-back guarantee.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://elementor.com/pricing/",
+      "checkedAt": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "p-elementor-002",
+      "storeId": "elementor",
+      "type": "deal",
+      "discount": "$84/YR",
+      "title": "Elementor Pro Advanced Solo — $84/year for 1 site",
+      "description": "All 85 Pro widgets plus the Popup Builder, custom code & CSS and eCommerce (WooCommerce) features for one website. Billed annually; 30-day money-back guarantee.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://elementor.com/pricing/",
+      "checkedAt": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "p-elementor-003",
+      "storeId": "elementor",
+      "type": "deal",
+      "discount": "$108/YR",
+      "title": "Elementor Pro Advanced — 3 sites for $108/year",
+      "description": "The full Advanced feature set (85 widgets, popups, custom CSS, eCommerce) on 3 websites — $3/month per site. Billed annually; 30-day money-back guarantee.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://elementor.com/pricing/",
+      "checkedAt": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "p-elementor-004",
+      "storeId": "elementor",
+      "type": "deal",
+      "discount": "$180/YR",
+      "title": "Elementor One — all Pro features + AI and site tools for $180/year",
+      "description": "Everything in Pro plus 25,000 monthly AI credits, image optimization (listed as a $60/yr value), site accessibility tools ($120/yr value) and email deliverability ($60/yr value) for one site. Billed annually; 30-day money-back guarantee.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://elementor.com/pricing/",
+      "checkedAt": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "p-elementor-005",
+      "storeId": "elementor",
+      "type": "deal",
+      "discount": "FREE",
+      "title": "Elementor free plugin — drag-and-drop builder at $0",
+      "description": "The core Elementor editor with its free widgets, containers and responsive controls. Available free on WordPress.org; upgrade to Pro only when you need it.",
+      "code": null,
+      "event": null,
+      "verified": true,
+      "exclusive": false,
+      "usedCount": 0,
+      "lastSaving": null,
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "expiresAt": null,
+      "sourceUrl": "https://elementor.com/pricing/",
+      "checkedAt": "2026-12-28T00:00:00.000Z"
     }
   ]
 }

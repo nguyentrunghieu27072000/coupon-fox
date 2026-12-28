@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { PostMeta } from '../types';
 import { AffiliateLink, OutLink } from '@/components/blog/PostLinks';
 
-// Giá lấy từ trang chính thức ngày 2026-12-25:
+// Giá lấy từ trang chính thức ngày 2026-12-25 (Elementor kiểm tra lại 2026-12-28):
 // - https://www.elegantthemes.com/pricing/  - https://elementor.com/pricing/  - https://wpastra.com/pricing/
 // Khi cập nhật giá: sửa bảng bên dưới + đổi meta.updated.
 export const meta: PostMeta = {
@@ -11,9 +11,11 @@ export const meta: PostMeta = {
   description:
     'Astra, Divi and Elementor compared on real 2026 pricing, site limits, free versions, refunds and lock-in — plus which one fits a single site, a small business or a freelancer.',
   published: '2026-12-25',
-  updated: '2026-12-25',
+  updated: '2026-12-28',
   readingMinutes: 9,
   tags: ['WordPress', 'Divi', 'Elementor', 'Astra'],
+  stores: ['elegant-themes', 'elementor'],
+  aiAssisted: true,
 };
 
 export default function Content() {
@@ -29,7 +31,7 @@ export default function Content() {
         <strong>How we wrote this:</strong> every price below was taken from the official pricing pages of{' '}
         <OutLink href="https://wpastra.com/pricing/">Astra</OutLink>,{' '}
         <OutLink href="https://www.elegantthemes.com/pricing/">Divi</OutLink> and{' '}
-        <OutLink href="https://elementor.com/pricing/">Elementor</OutLink> on December 25, 2026. We have not run our
+        <AffiliateLink store="elementor">Elementor</AffiliateLink> on December 25, 2026. We have not run our
         own speed benchmarks, so we don’t make performance claims. Prices change often — always confirm the final
         price at checkout.
       </p>
@@ -168,8 +170,8 @@ export default function Content() {
         every Divi plan covers unlimited sites.
       </p>
       <p>
-        You can see all current Divi offers, including the lifetime and Pro bundles, on our{' '}
-        <Link href="/store/elegant-themes">Elegant Themes deals page</Link>.
+        You can see all current offers on our <Link href="/store/elegant-themes">Elegant Themes (Divi) deals
+        page</Link> and our <Link href="/store/elementor">Elementor deals page</Link>.
       </p>
 
       <h2 id="three-year-cost">What it costs over three years</h2>
@@ -330,10 +332,12 @@ export default function Content() {
 
       <h2 id="disclosure">Disclosure</h2>
       <p>
-        CouponFox earns a commission if you buy Divi through{' '}
-        <AffiliateLink store="elegant-themes">our Elegant Themes link</AffiliateLink>, at no extra cost to you. We do
-        not currently earn commissions from Elementor or Brainstorm Force (Astra); links to them go straight to their
-        official sites. Read our full <Link href="/affiliate-disclosure">affiliate disclosure</Link>.
+        CouponFox earns a commission if you buy through{' '}
+        <AffiliateLink store="elegant-themes">our Elegant Themes (Divi) link</AffiliateLink> or{' '}
+        <AffiliateLink store="elementor">our Elementor link</AffiliateLink>, at no extra cost to you. We do not
+        currently earn commissions from Brainstorm Force (Astra); links to Astra go straight to its official site.
+        Commissions never change the prices or facts in this guide. Read our full{' '}
+        <Link href="/affiliate-disclosure">affiliate disclosure</Link>.
       </p>
     </>
   );

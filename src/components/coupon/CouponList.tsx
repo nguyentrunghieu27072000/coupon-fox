@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import CouponCard from './CouponCard';
+import AffiliateNotice from './AffiliateNotice';
 import type { ICouponWithStore } from '@/types/coupon';
 
 type Filter = 'all' | 'code' | 'deal' | 'verified';
@@ -39,6 +40,7 @@ export default function CouponList({ coupons, showStore = true }: { coupons: ICo
           </button>
         ))}
       </div>
+      <AffiliateNotice className="-mt-1 mb-4" />
       <div className="flex flex-col gap-4">
         {visible.map((c) => <CouponCard key={c.id} coupon={c} showStore={showStore} />)}
         {visible.length === 0 && <p className="rounded-2xl bg-white p-8 text-center text-muted">No offers in this filter.</p>}

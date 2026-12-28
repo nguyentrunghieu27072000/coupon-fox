@@ -16,6 +16,10 @@ import {
 } from '@/lib/data';
 import { OUT_LINK_REL, storeOutUrl } from '@/lib/links';
 import { pageMeta } from '@/lib/seo';
+import { getStoreGuide } from '@/content/stores';
+import { getPostsForStore } from '@/content/blog';
+import { formatPostDate } from '@/components/blog/formatDate';
+import { SITE } from '@/config/site';
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -31,9 +35,11 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const store = getStoreBySlug((await params).slug);
   if (!store) return { title: 'Store not found' };
   const n = countCouponsForStore(store.id);
+  const guide = getStoreGuide(store.slug);
+  const month = new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
   return pageMeta({
-    title: storeHeading(store.name, hasActiveCodes(store.id)),
-    description: `${n} current ${store.name} offer${n === 1 ? '' : 's'}, checked against ${store.domain}. ${store.description}`,
+    title: guide ? guide.seoTitle.replace('{month}', month) : storeHeading(store.name, hasActiveCodes(store.id)),
+    description: guide?.seoDescription ?? `${n} current ${store.name} offer${n === 1 ? '' : 's'}, checked against ${store.domain}. ${store.description}`,
     path: `/store/${store.slug}`,
   });
 }
@@ -51,9 +57,21 @@ export default async function StorePage({ params }: Params) {
     .filter((s) => s.id !== store.id && isPartner(s) === isPartner(store))
     .slice(0, 6);
   const month = new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+  const guide = getStoreGuide(store.slug);
+  const guides = getPostsForStore(store.slug);
+  const breadcrumbLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
+      { '@type': 'ListItem', position: 2, name: 'Stores', item: `${SITE.url}/stores` },
+      { '@type': 'ListItem', position: 3, name: store.name, item: `${SITE.url}/store/${store.slug}` },
+    ],
+  };
 
   return (
     <main className="mx-auto max-w-7xl px-4 py-10">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       <nav className="mb-6 text-sm text-muted">
         <Link href="/" className="hover:text-ink">Home</Link> / <Link href="/stores" className="hover:text-ink">Stores</Link> / <span className="text-ink">{store.name}</span>
       </nav>
@@ -86,6 +104,17 @@ export default async function StorePage({ params }: Params) {
               </div>
             </section>
           )}
+          {guide && (
+            <section className="mt-14 rounded-3xl border border-line bg-white p-6 md:p-10">
+              <p className="text-sm text-muted">
+                Prices checked on {store.domain} on {formatPostDate(guide.checkedAt)}.
+                {guide.aiAssisted && <> <strong className="text-ink">AI disclosure:</strong> this guide was drafted with AI assistance and fact-checked against the official pricing page.</>}
+              </p>
+              <div className="prose-blog mt-2">
+                <guide.Content />
+              </div>
+            </section>
+          )}
         </div>
 
         <aside className="space-y-6">
@@ -100,6 +129,20 @@ export default async function StorePage({ params }: Params) {
               ))}
             </div>
           </div>
+          {guides.length > 0 && (
+            <div className="rounded-2xl border border-line bg-white p-6">
+              <h2 className="font-display text-lg font-bold">Guides</h2>
+              <ul className="mt-3 space-y-3">
+                {guides.map(({ meta }) => (
+                  <li key={meta.slug}>
+                    <Link href={`/blog/${meta.slug}`} className="text-sm font-medium text-ink hover:text-accent">
+                      {meta.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
           {related.length > 0 && (
             <div className="rounded-2xl border border-line bg-white p-6">
               <h2 className="font-display text-lg font-bold">Similar stores</h2>

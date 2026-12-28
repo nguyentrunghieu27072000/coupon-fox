@@ -45,9 +45,17 @@ export default function AffiliateDisclosurePage() {
         See <Link href="/how-we-verify">how we verify deals</Link>.
       </p>
 
+      <H2>AI-assisted content</H2>
+      <p>
+        Some articles and offer descriptions are drafted with the help of AI tools. Articles that use AI are labelled at
+        the top. Prices, plans and other facts are always checked against the merchant&apos;s official pages before
+        publishing.
+      </p>
+
       <H2>Trademarks</H2>
       <p>
-        Brand names and logos belong to their owners. Their appearance here does not mean they endorse {SITE.name}.
+        Brand names and logos belong to their owners and are used only to identify their products. {SITE.name} is an
+        independent site: it is not affiliated with, endorsed by or sponsored by any of the brands we list.
       </p>
 
       <p>

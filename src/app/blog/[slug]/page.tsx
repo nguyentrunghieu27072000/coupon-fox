@@ -51,8 +51,16 @@ export default async function BlogPost({ params }: Params) {
         By the {SITE.name} team · Updated {formatPostDate(meta.updated)} · {meta.readingMinutes} min read
       </p>
       <p className="mt-6 rounded-2xl border border-line bg-white px-4 py-3 text-sm text-muted">
-        Some links in this article are affiliate links: we may earn a commission at no extra cost to you.{' '}
+        <strong className="text-ink">Commissions earned:</strong> some links in this article are affiliate links, so we
+        may earn a commission at no extra cost to you.{' '}
         <Link href="/affiliate-disclosure" className="text-accent underline underline-offset-2">Learn more</Link>.
+        {meta.aiAssisted && (
+          <>
+            {' '}
+            <strong className="text-ink">AI disclosure:</strong> this article was drafted with AI assistance; prices and
+            facts were checked against the vendors’ official pages on the date shown.
+          </>
+        )}
       </p>
       <article className="prose-blog mt-10">
         <Content />
