@@ -92,8 +92,8 @@ export default async function StorePage({ params }: Params) {
         </div>
       </header>
 
-      <div className="mt-8 grid gap-10 lg:grid-cols-[1fr_300px]">
-        <div>
+      <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
+        <div className="min-w-0">
           <CouponList coupons={coupons} showStore={false} />
           {expired.length > 0 && (
             <section className="mt-12">
